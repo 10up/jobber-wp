@@ -4,7 +4,7 @@ All notable changes to this project will be documented in this file, per [the Ke
 
 ## [Unreleased] - TBD
 
-## [1.1.0] - 2026-10-22
+## [1.1.0] - 2026-11-30
 
 ### Added
 

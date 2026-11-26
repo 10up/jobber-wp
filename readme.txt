@@ -112,7 +112,7 @@ We connect to [Jobber](https://www.getjobber.com/) ([privacy policy](https://www
 
 == Changelog ==
 
-= 1.1.0 - 2026-10-22 =
+= 1.1.0 - 2026-11-30 =
 
 * **Added:** Choose any form from your connected Jobber account in the Jobber block, instead of only a Booking or Request form. Every enabled form is listed by name, with the account default labelled and preselected (props [@faisal-alvi](https://github.com/faisal-alvi), [@joemcgill](https://github.com/joemcgill), [@nicholasio](https://github.com/nicholasio), [@qasumitbagthariya](https://github.com/qasumitbagthariya) via [#72](https://github.com/10up/jobber-wp/pull/72)).
 * **Added:** `jobber_pre_query` filter to short circuit middleware requests, for local development and end to end tests (props [@faisal-alvi](https://github.com/faisal-alvi), [@joemcgill](https://github.com/joemcgill), [@nicholasio](https://github.com/nicholasio), [@qasumitbagthariya](https://github.com/qasumitbagthariya) via [#72](https://github.com/10up/jobber-wp/pull/72)).
