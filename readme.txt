@@ -16,7 +16,7 @@ Together Jobber and WordPress help you get discovered, build credibility, and co
 
 **Embed Jobber's powerful online booking and request forms directly into your WordPress site.**
 
-With the Jobber WordPress plugin, home service pros can add fully integrated client intake forms in just a few clicks. Pick any form from your Jobber account and turn website visitors into clients fast.
+With the Jobber WordPress plugin, home service pros can add fully integrated client intake forms in just a few clicks. Choose between Booking or Request modes and turn website visitors into clients fast.
 
 All submissions are automatically synced to Jobber to create clients, requests, and bookings, making it easy for potential customers to get a quote quickly, and book your services with confidence.
 
@@ -75,7 +75,7 @@ Get 20% off your first 6 months, plus a 14-day free trial. [Claim your offer now
 2. Activate the plugin through the 'Plugins' screen in WordPress.
 3. Go to the Jobber settings page in your WordPress dashboard.
 4. Connect your Jobber account to your site.
-5. Insert the Jobber block into any page or post and choose which of your Jobber forms to display.
+5. Insert the Jobber block into any page or post, selecting the form type you want to use: Booking or Request.
 
 == Before You Start ==
 
@@ -92,11 +92,9 @@ Yes. You'll need an active Jobber account to authenticate the plugin and sync fo
 
 Don't have a Jobber account? [Sign up](https://getjobber.com/plp/wordpress) to receive 20% off your first 6 months and a free 14-day trial.
 
-= Can I choose which form to display? =
+= Can I switch between Booking and Request forms? =
 
-Yes. The block lists every enabled form on your connected Jobber account, with your account default preselected, and you can change it at any time.
-
-If you added the block before this was possible, it keeps showing the form it was already set to until you pick one.
+Yes, you can configure the block to display either type and change it anytime.
 
 = Does the plugin match my site’s design? =
 
@@ -114,10 +112,20 @@ We connect to [Jobber](https://www.getjobber.com/) ([privacy policy](https://www
 
 == Changelog ==
 
-= Unreleased =
+= 1.1.0 - 2026-11-30 =
 
-* **Added:** Choose any form from your connected Jobber account, instead of only a Booking or Request form.
-* **Changed:** Blocks added before this update keep displaying the form they were set to, and prompt you to choose one when edited.
+* **Added:** Choose any form from your connected Jobber account in the Jobber block, instead of only a Booking or Request form. Every enabled form is listed by name, with the account default labelled and preselected (props [@faisal-alvi](https://github.com/faisal-alvi), [@joemcgill](https://github.com/joemcgill), [@nicholasio](https://github.com/nicholasio), [@qasumitbagthariya](https://github.com/qasumitbagthariya) via [#72](https://github.com/10up/jobber-wp/pull/72)).
+* **Added:** `jobber_pre_query` filter to short circuit middleware requests, for local development and end to end tests (props [@faisal-alvi](https://github.com/faisal-alvi), [@joemcgill](https://github.com/joemcgill), [@nicholasio](https://github.com/nicholasio), [@qasumitbagthariya](https://github.com/qasumitbagthariya) via [#72](https://github.com/10up/jobber-wp/pull/72)).
+* **Added:** `jobber_form_height` filter to change the height used when a form renders in an iframe (props [@faisal-alvi](https://github.com/faisal-alvi), [@joemcgill](https://github.com/joemcgill), [@nicholasio](https://github.com/nicholasio), [@qasumitbagthariya](https://github.com/qasumitbagthariya) via [#72](https://github.com/10up/jobber-wp/pull/72)).
+* **Changed:** Blocks added before this update keep showing the form they were set to, with a note in the editor explaining that any form can now be chosen (props [@faisal-alvi](https://github.com/faisal-alvi), [@joemcgill](https://github.com/joemcgill), [@nicholasio](https://github.com/nicholasio), [@qasumitbagthariya](https://github.com/qasumitbagthariya) via [#72](https://github.com/10up/jobber-wp/pull/72)).
+* **Changed:** If a block's form is turned off or deleted in Jobber, visitors see the account's default form instead (props [@faisal-alvi](https://github.com/faisal-alvi), [@joemcgill](https://github.com/joemcgill), [@nicholasio](https://github.com/nicholasio), [@qasumitbagthariya](https://github.com/qasumitbagthariya) via [#72](https://github.com/10up/jobber-wp/pull/72)).
+* **Changed:** The editor preview sizes itself to the form, and booking forms render shorter than request forms (props [@faisal-alvi](https://github.com/faisal-alvi), [@joemcgill](https://github.com/joemcgill), [@nicholasio](https://github.com/nicholasio), [@qasumitbagthariya](https://github.com/qasumitbagthariya) via [#72](https://github.com/10up/jobber-wp/pull/72)).
+* **Changed:** Bump WordPress "tested up to" version to 7.1 (props [@faisal-alvi](https://github.com/faisal-alvi), [@joemcgill](https://github.com/joemcgill) via [#73](https://github.com/10up/jobber-wp/pull/73)).
+* **Changed:** Bump WordPress minimum supported version to 6.9 (props [@faisal-alvi](https://github.com/faisal-alvi), [@joemcgill](https://github.com/joemcgill), [@qasumitbagthariya](https://github.com/qasumitbagthariya) via [#74](https://github.com/10up/jobber-wp/pull/74)).
+* **Fixed:** Several Jobber forms on one page now each resize to their own height (props [@faisal-alvi](https://github.com/faisal-alvi), [@joemcgill](https://github.com/joemcgill), [@nicholasio](https://github.com/nicholasio), [@qasumitbagthariya](https://github.com/qasumitbagthariya) via [#72](https://github.com/10up/jobber-wp/pull/72)).
+* **Fixed:** Deactivating the plugin now removes all cached form data, including data left by earlier versions (props [@faisal-alvi](https://github.com/faisal-alvi), [@joemcgill](https://github.com/joemcgill), [@nicholasio](https://github.com/nicholasio), [@qasumitbagthariya](https://github.com/qasumitbagthariya) via [#72](https://github.com/10up/jobber-wp/pull/72)).
+* **Developer:** Add end to end tests with Cypress (props [@faisal-alvi](https://github.com/faisal-alvi), [@dkotter](https://github.com/dkotter) via [#58](https://github.com/10up/jobber-wp/pull/58)).
+* **Developer:** Fix the E2E and Plugin Check workflows (props [@faisal-alvi](https://github.com/faisal-alvi), [@joemcgill](https://github.com/joemcgill) via [#73](https://github.com/10up/jobber-wp/pull/73)).
 
 = 1.0.0 - 2025-06-12 =
 
