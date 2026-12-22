@@ -13,6 +13,10 @@ It is for test sites only. It is not part of the Jobber plugin release, and it i
 
 ## Install
 
+In the repo's wp-env environment (`npm run env:start`), the switcher is already installed and active on the development site. Go straight to [Switch to staging](#switch-to-staging).
+
+On any other site:
+
 1. Copy or symlink this folder into `wp-content/plugins` on a site that has the Jobber plugin:
 
    ```bash
