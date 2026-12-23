@@ -5,6 +5,7 @@
 /assets
 /node_modules
 /tests
+/tools
 
 # Files to ignore
 /.*
