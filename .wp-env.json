@@ -1,6 +1,9 @@
 {
   "plugins": [".", "./tests/test-plugin"],
   "env": {
+    "development": {
+      "plugins": [".", "./tests/test-plugin", "./tools/jobber-api-switcher"]
+    },
     "tests": {
       "mappings": {
         "wp-cli.yml": "./tests/bin/wp-cli.yml"
