@@ -4,17 +4,31 @@ All notable changes to this project will be documented in this file, per [the Ke
 
 ## [Unreleased] - TBD
 
+## [1.1.0] - 2026-11-30
+
 ### Added
 
-- Choose any form from the connected Jobber account, rather than only a booking or a request form. The block lists every enabled form, labels the account default and preselects it.
-- New `jobber_pre_query` filter to short circuit middleware requests, so the form flow can be driven from fixtures in local development and end to end tests.
-- New `jobber_form_height` filter to override the height used when a form is rendered in an iframe.
+- Choose any form from your connected Jobber account in the Jobber block, instead of only a Booking or Request form. Every enabled form is listed by name, with the account default labelled and preselected (props [@faisal-alvi](https://github.com/faisal-alvi), [@joemcgill](https://github.com/joemcgill), [@nicholasio](https://github.com/nicholasio), [@qasumitbagthariya](https://github.com/qasumitbagthariya) via [#72](https://github.com/10up/jobber-wp/pull/72)).
+- Add `jobber_pre_query` filter to short circuit middleware requests, for local development and end to end tests (props [@faisal-alvi](https://github.com/faisal-alvi), [@joemcgill](https://github.com/joemcgill), [@nicholasio](https://github.com/nicholasio), [@qasumitbagthariya](https://github.com/qasumitbagthariya) via [#72](https://github.com/10up/jobber-wp/pull/72)).
+- Add `jobber_form_height` filter to change the height used when a form renders in an iframe (props [@faisal-alvi](https://github.com/faisal-alvi), [@joemcgill](https://github.com/joemcgill), [@nicholasio](https://github.com/nicholasio), [@qasumitbagthariya](https://github.com/qasumitbagthariya) via [#72](https://github.com/10up/jobber-wp/pull/72)).
 
 ### Changed
 
-- Blocks saved before this update keep rendering the form they were set to, and show a notice in the editor asking for a form to be chosen. Nothing is changed on their behalf.
-- Form height now follows Jobber's `bookingType` (`NONE`, `JOB` or `ASSESSMENT`) instead of the old booking/request pair.
-- Cached middleware responses are recorded in an index so deactivation can remove all of them, including the options left behind by earlier versions.
+- Blocks added before this update keep showing the form they were set to, with a note in the editor explaining that any form can now be chosen (props [@faisal-alvi](https://github.com/faisal-alvi), [@joemcgill](https://github.com/joemcgill), [@nicholasio](https://github.com/nicholasio), [@qasumitbagthariya](https://github.com/qasumitbagthariya) via [#72](https://github.com/10up/jobber-wp/pull/72)).
+- If a block's form is turned off or deleted in Jobber, visitors see the account's default form instead (props [@faisal-alvi](https://github.com/faisal-alvi), [@joemcgill](https://github.com/joemcgill), [@nicholasio](https://github.com/nicholasio), [@qasumitbagthariya](https://github.com/qasumitbagthariya) via [#72](https://github.com/10up/jobber-wp/pull/72)).
+- The editor preview sizes itself to the form, and booking forms render shorter than request forms (props [@faisal-alvi](https://github.com/faisal-alvi), [@joemcgill](https://github.com/joemcgill), [@nicholasio](https://github.com/nicholasio), [@qasumitbagthariya](https://github.com/qasumitbagthariya) via [#72](https://github.com/10up/jobber-wp/pull/72)).
+- Bump WordPress "tested up to" version to 7.1 (props [@faisal-alvi](https://github.com/faisal-alvi), [@joemcgill](https://github.com/joemcgill) via [#73](https://github.com/10up/jobber-wp/pull/73)).
+- Bump WordPress minimum supported version to 6.9 (props [@faisal-alvi](https://github.com/faisal-alvi), [@joemcgill](https://github.com/joemcgill), [@qasumitbagthariya](https://github.com/qasumitbagthariya) via [#74](https://github.com/10up/jobber-wp/pull/74)).
+
+### Fixed
+
+- Several Jobber forms on one page now each resize to their own height (props [@faisal-alvi](https://github.com/faisal-alvi), [@joemcgill](https://github.com/joemcgill), [@nicholasio](https://github.com/nicholasio), [@qasumitbagthariya](https://github.com/qasumitbagthariya) via [#72](https://github.com/10up/jobber-wp/pull/72)).
+- Deactivating the plugin now removes all cached form data, including data left by earlier versions (props [@faisal-alvi](https://github.com/faisal-alvi), [@joemcgill](https://github.com/joemcgill), [@nicholasio](https://github.com/nicholasio), [@qasumitbagthariya](https://github.com/qasumitbagthariya) via [#72](https://github.com/10up/jobber-wp/pull/72)).
+
+### Developer
+
+- Add end to end tests with Cypress (props [@faisal-alvi](https://github.com/faisal-alvi), [@dkotter](https://github.com/dkotter) via [#58](https://github.com/10up/jobber-wp/pull/58)).
+- Fix the E2E and Plugin Check workflows (props [@faisal-alvi](https://github.com/faisal-alvi), [@joemcgill](https://github.com/joemcgill) via [#73](https://github.com/10up/jobber-wp/pull/73)).
 
 ## [1.0.0] - 2025-06-12
 
@@ -60,4 +74,5 @@ Initial release of the Jobber plugin. 🎉
 - Update readmes with screenshots (props [@dkotter](https://github.com/dkotter), [@vikrampm1](https://github.com/vikrampm1) via [#57](https://github.com/10up/jobber-wp/pull/57)).
 
 [Unreleased]: https://github.com/10up/jobber-wp/compare/trunk...develop
+[1.1.0]: https://github.com/10up/jobber-wp/compare/1.0.0...1.1.0
 [1.0.0]: https://github.com/10up/jobber-wp/releases/tag/1.0.0
